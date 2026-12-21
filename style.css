@@ -153,6 +153,16 @@
     grid-template-columns: 1fr;
   }
 }
+/* Improve contact email accessibility */
+.contact-section a[href^="mailto:"] {
+    color: #72e0d5;
+    text-decoration: underline;
+}
+
+.contact-section a[href^="mailto:"]:hover,
+.contact-section a[href^="mailto:"]:focus {
+    color: #ffffff;
+}
 
 
 
